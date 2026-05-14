@@ -1,0 +1,11 @@
+{
+  "30a5b83adacbce0fe3ffa2408228d174": {
+    "content": "{\"time_constraints\": {\"start_time\": \"1996-02-01\", \"end_time\": \"1996-02-29\"}, \"entities\": [\"Pat Duncan\"]}",
+    "prompt": "Which position did Pat Duncan hold in Feb 1996?",
+    "quantized": false,
+    "min_val": 0,
+    "max_val": 0,
+    "mode": "dynamic",
+    "cache_type": "time_entities"
+  }
+}
